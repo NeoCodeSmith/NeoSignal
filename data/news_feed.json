@@ -1,26 +1,42 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T18:48:47.460854+00:00",
-    "article_count": 29,
-    "raw_count": 39,
+    "generated_at": "2026-12-13T18:18:23.880430+00:00",
+    "article_count": 31,
+    "raw_count": 38,
     "config_version": "4.0"
   },
   "articles": [
     {
-      "id": "8c58e112ab39",
-      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-      "url": "https://www.signalandnoise.email/projects/geb-astra/",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 10,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:27.183860+00:00",
-      "authenticity_score": 0.9,
+      "id": "d1a89f5aa282",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.705945+00:00",
+      "authenticity_score": 0.8,
       "source_count": 2,
       "all_sources": [
-        "HackerNews",
-        "The Verge AI"
+        "The Verge AI",
+        "TechCrunch AI"
+      ]
+    },
+    {
+      "id": "561b89991346",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 114,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:17:58.542944+00:00",
+      "authenticity_score": 0.6,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
       ]
     },
     {
@@ -30,9 +46,9 @@
       "summary": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks -...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 92,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:26.771913+00:00",
+      "score": 99,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:00.245460+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -40,47 +56,15 @@
       ]
     },
     {
-      "id": "fd865e5d2084",
-      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-      "url": "https://github.com/gfire-sigs/gvx",
-      "summary": "Hi HackerNews, I'm the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in userspace. It supports standard OCI containers, dind, and local k3s clusters, and...",
+      "id": "214a3f713e3d",
+      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "url": "https://github.com/arnaudsm/Relecture",
+      "summary": "Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative. I trained a 2B LLM based on Qwen3.5 for context-aware grammar and spell checking, and it works surprisingly well !...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 78,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:30.482732+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "a7add9d8b7b4",
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "summary": "I built agent-hardware because some applications rely on hardware peripherals to test certain features. Agents often skip testing those parts, or test them with mocked code. Those untested cases are usually the edge cases that the agents are rarely trained on. Many bugs appear...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 58,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:29.870348+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "98b40aa3c5ee",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "summary": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 57,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.268773+00:00",
+      "score": 25,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:02.847043+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -94,9 +78,25 @@
       "summary": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 21,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:27.014967+00:00",
+      "score": 23,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:01.210127+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "2adb392a6afb",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 22,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:01.048994+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -110,9 +110,9 @@
       "summary": "I'm Matt Sergeant the author of Haraka. I just release v4 to npm. For those who don't know the project, Haraka is an SMTP (email) server that I wrote to try and solve performance problems I was having with my spamtrap SMTP server written in Perl. It turned out to be quite...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 17,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:28.212119+00:00",
+      "score": 18,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:03.117797+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -120,19 +120,67 @@
       ]
     },
     {
-      "id": "0e4b331922c7",
-      "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
-      "url": "https://github.com/rithvik-708/turbo.cpp",
-      "summary": "Hi HN, I'm a final-year undergrad. I wrote Turbo.cpp to understand CPU inference from the bottom up: a GGUF loader, a tokenizer, the Llama forward pass, and quantized Q4_K/Q6_K dot-product kernels written by hand with AVX2 intrinsics. It uses no third-party libraries. I...",
+      "id": "8c58e112ab39",
+      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+      "url": "https://www.signalandnoise.email/projects/geb-astra/",
+      "summary": "",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 2,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:26.934320+00:00",
+      "score": 14,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:01.583200+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
         "HackerNews"
+      ]
+    },
+    {
+      "id": "ec8e8d820d72",
+      "title": "Show HN: TracePcap – Self-hosted PCAP forensics with Suricata and local LLMs",
+      "url": "https://github.com/NotYuSheng/TracePcap",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 5,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:03.620049+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "46402f1f7fa9",
+      "title": "Show HN: Hive Synthwave – generative music from live blockchain blocks",
+      "url": "https://ausbit.dev/",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 4,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:01.980993+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "8d851b0943f9",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108753+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "TechCrunch AI"
       ]
     },
     {
@@ -143,8 +191,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652525+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108836+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -159,8 +207,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652578+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108852+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -175,8 +223,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652612+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108875+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -191,8 +239,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652630+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108893+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -207,8 +255,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652654+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108914+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -223,8 +271,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652681+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108934+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -239,8 +287,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652719+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108966+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -255,8 +303,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652739+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108983+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -271,8 +319,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652755+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.108999+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -287,8 +335,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652801+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.109036+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -303,24 +351,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652817+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "d8f30ed08f62",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:31.652834+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:05.109050+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -335,8 +367,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.098587+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.602235+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -351,8 +383,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.098669+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.602321+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -367,8 +399,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.098753+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.602395+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -383,8 +415,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.127217+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.706010+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -399,8 +431,24 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.127296+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.706049+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": "45d87da3bbaf",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.706095+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -415,8 +463,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.127408+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.706143+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -431,8 +479,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.127442+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.706171+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -447,24 +495,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.127481+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "8e437d346fd3",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-12",
-      "scraped_at": "2026-12-12T18:48:47.127515+00:00",
+      "date": "2026-12-13",
+      "scraped_at": "2026-12-13T18:18:20.706199+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
