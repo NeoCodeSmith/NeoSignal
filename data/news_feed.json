@@ -1,11 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T18:18:23.880430+00:00",
-    "article_count": 31,
-    "raw_count": 38,
+    "generated_at": "2026-12-14T05:50:06.251945+00:00",
+    "article_count": 29,
+    "raw_count": 40,
     "config_version": "4.0"
   },
   "articles": [
+    {
+      "id": "8c58e112ab39",
+      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+      "url": "https://www.signalandnoise.email/projects/geb-astra/",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can...",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 14,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:48.424281+00:00",
+      "authenticity_score": 0.9,
+      "source_count": 2,
+      "all_sources": [
+        "HackerNews",
+        "The Verge AI"
+      ]
+    },
     {
       "id": "d1a89f5aa282",
       "title": "Researchers derailed AI cyberattacks with video games",
@@ -14,13 +31,13 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.705945+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.326832+00:00",
       "authenticity_score": 0.8,
       "source_count": 2,
       "all_sources": [
-        "The Verge AI",
-        "TechCrunch AI"
+        "TechCrunch AI",
+        "The Verge AI"
       ]
     },
     {
@@ -30,9 +47,9 @@
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 114,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:17:58.542944+00:00",
+      "score": 125,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:43.843365+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -46,26 +63,10 @@
       "summary": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks -...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 99,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:00.245460+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "214a3f713e3d",
-      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-      "url": "https://github.com/arnaudsm/Relecture",
-      "summary": "Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative. I trained a 2B LLM based on Qwen3.5 for context-aware grammar and spell checking, and it works surprisingly well !...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 25,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:02.847043+00:00",
-      "authenticity_score": 0.5,
+      "score": 100,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:45.392701+00:00",
+      "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
         "HackerNews"
@@ -78,9 +79,9 @@
       "summary": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 23,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:01.210127+00:00",
+      "score": 24,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:47.086072+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -95,8 +96,8 @@
       "source": "HackerNews",
       "source_type": "community",
       "score": 22,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:01.048994+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:47.707371+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -104,31 +105,15 @@
       ]
     },
     {
-      "id": "fdf1fb2a193d",
-      "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
-      "url": "https://harakamail.com",
-      "summary": "I'm Matt Sergeant the author of Haraka. I just release v4 to npm. For those who don't know the project, Haraka is an SMTP (email) server that I wrote to try and solve performance problems I was having with my spamtrap SMTP server written in Perl. It turned out to be quite...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 18,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:03.117797+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "8c58e112ab39",
-      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-      "url": "https://www.signalandnoise.email/projects/geb-astra/",
+      "id": "f9bdafa52cd5",
+      "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+      "url": "https://twitter.com/gokayfem/status/2132155118778757339",
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 14,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:01.583200+00:00",
+      "score": 6,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:45.054279+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -136,15 +121,15 @@
       ]
     },
     {
-      "id": "ec8e8d820d72",
-      "title": "Show HN: TracePcap – Self-hosted PCAP forensics with Suricata and local LLMs",
-      "url": "https://github.com/NotYuSheng/TracePcap",
+      "id": "8eb6749e384c",
+      "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+      "url": "https://wanmint.com/",
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
       "score": 5,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:03.620049+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:48.852258+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -152,19 +137,51 @@
       ]
     },
     {
-      "id": "46402f1f7fa9",
-      "title": "Show HN: Hive Synthwave – generative music from live blockchain blocks",
-      "url": "https://ausbit.dev/",
+      "id": "04a75e07602e",
+      "title": "Show HN: Doom – 4-point affine-square key recovery and Mobius torus OPRF repair",
+      "url": "https://github.com/ZortexHQ/doom-repair-proof",
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 4,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:01.980993+00:00",
+      "score": 2,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:46.002367+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
         "HackerNews"
+      ]
+    },
+    {
+      "id": "ab56ec561e4a",
+      "title": "Show HN: Myrel – One Workspace for Claude Code, Codex and Other Coding CLIs",
+      "url": "https://github.com/Fibteq-Inc/Myrel",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 2,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:46.356038+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "ca15c08b4cd1",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.900853+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "TechCrunch AI"
       ]
     },
     {
@@ -175,8 +192,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108753+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.900902+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -191,8 +208,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108836+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.900937+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -207,8 +224,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108852+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.900947+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -223,8 +240,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108875+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.900969+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -239,8 +256,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108893+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.900982+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -255,8 +272,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108914+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.900999+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -271,8 +288,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108934+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.901013+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -287,8 +304,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108966+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.901037+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -303,8 +320,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108983+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.901048+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -319,40 +336,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.108999+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "39083ddc7d93",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.109036+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "988a1f05e312",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:05.109050+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:49:49.901059+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -367,8 +352,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.602235+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.287914+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -383,8 +368,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.602321+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.287984+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -399,8 +384,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.602395+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.288042+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -415,8 +400,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.706010+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.326900+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -431,24 +416,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.706049+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "45d87da3bbaf",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.706095+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.326927+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -463,8 +432,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.706143+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.327007+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -479,8 +448,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.706171+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.327028+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -495,8 +464,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-13",
-      "scraped_at": "2026-12-13T18:18:20.706199+00:00",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T05:50:05.327050+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
