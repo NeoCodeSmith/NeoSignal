@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T10:39:37.140652+00:00",
+    "generated_at": "2026-12-27T19:57:25.989380+00:00",
     "article_count": 30,
-    "raw_count": 41,
+    "raw_count": 40,
     "config_version": "4.0"
   },
   "articles": [
@@ -15,7 +15,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:36.772189+00:00",
+      "scraped_at": "2026-12-27T19:57:25.227524+00:00",
       "authenticity_score": 0.8,
       "source_count": 2,
       "all_sources": [
@@ -32,12 +32,12 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:36.712621+00:00",
+      "scraped_at": "2026-12-27T19:57:25.213374+00:00",
       "authenticity_score": 0.8,
       "source_count": 2,
       "all_sources": [
-        "MIT Tech Review",
-        "The Verge AI"
+        "The Verge AI",
+        "MIT Tech Review"
       ]
     },
     {
@@ -47,9 +47,9 @@
       "summary": "TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search Works fully offline, no account creation, no tracking, no in-app purchases Hey everyone! A few days ago I wondered what the...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 494,
+      "score": 496,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:16.858694+00:00",
+      "scraped_at": "2026-12-27T19:57:06.986957+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -65,7 +65,7 @@
       "source_type": "community",
       "score": 338,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:16.986602+00:00",
+      "scraped_at": "2026-12-27T19:57:06.919442+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -81,24 +81,8 @@
       "source_type": "community",
       "score": 144,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:19.146837+00:00",
+      "scraped_at": "2026-12-27T19:57:09.492287+00:00",
       "authenticity_score": 0.6,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "fa78dfe1255f",
-      "title": "Show HN: A benchmark for Libc string/memory functions",
-      "url": "https://github.com/ClickHouse/libcBench",
-      "summary": "When switching between different libc implementations, like glibc, musl, llvm-libc, and cosmopolitan-libc, the main problem is the performance of functions like memcpy, memchr, and similar. It is extremely hard to test these functions because benchmarks often do not represent...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 51,
-      "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:20.245612+00:00",
-      "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
         "HackerNews"
@@ -113,7 +97,7 @@
       "source_type": "community",
       "score": 5,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:17.072759+00:00",
+      "scraped_at": "2026-12-27T19:57:09.561828+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -121,15 +105,47 @@
       ]
     },
     {
-      "id": "c0f7aff30eca",
-      "title": "Show HN: Parallel grep, cat and stats for rotated gzip and plain logs, in Rust",
-      "url": "https://github.com/kanutocd/pipelane-tools",
+      "id": "470ec202cff8",
+      "title": "Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed",
+      "url": "https://github.com/karim852/KUMO-Domain-Recon-Tool",
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
       "score": 4,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:19.507543+00:00",
+      "scraped_at": "2026-12-27T19:57:05.234529+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "5cee1eeb0524",
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "summary": "Hey all, I have something cool to share back to the community. I'm all in on local AI, and I've been working on an AI router for my brother and friends. It allows us to share our servers and models, assign priorities to tasks, and make better use of our mix of hardware. It’s...",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 4,
+      "date": "2026-12-27",
+      "scraped_at": "2026-12-27T19:57:09.221092+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "5998ff540513",
+      "title": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
+      "url": "https://icon.cooking/demo",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 3,
+      "date": "2026-12-27",
+      "scraped_at": "2026-12-27T19:57:05.529173+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -145,7 +161,7 @@
       "source_type": "community",
       "score": 3,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:14.200455+00:00",
+      "scraped_at": "2026-12-27T19:57:06.635602+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -153,19 +169,35 @@
       ]
     },
     {
-      "id": "716c38647c0b",
-      "title": "Show HN: KidPrompt – Kids describe a game in plain English, play in seconds",
-      "url": "https://kidprompt.ai/",
+      "id": "2c3baafb68f4",
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "url": "https://github.com/rockpunkgod/coevon",
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
       "score": 3,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:19.760851+00:00",
+      "scraped_at": "2026-12-27T19:57:07.125644+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
         "HackerNews"
+      ]
+    },
+    {
+      "id": "183f07835d14",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-27",
+      "scraped_at": "2026-12-27T19:57:10.088061+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "TechCrunch AI"
       ]
     },
     {
@@ -177,7 +209,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130554+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088116+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -193,7 +225,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130596+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088132+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -209,7 +241,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130621+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088154+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -225,7 +257,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130640+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088173+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -241,7 +273,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130662+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088195+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -257,7 +289,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130676+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088211+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -273,7 +305,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130698+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088227+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -289,7 +321,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130711+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088239+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -305,7 +337,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130724+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088252+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -321,7 +353,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130755+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088281+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -337,7 +369,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130768+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088293+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -353,7 +385,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130795+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088317+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -369,7 +401,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130810+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088331+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -385,39 +417,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130822+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "60ca9a3f12fb",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130834+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "dc77ba78f123",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "summary": "Pricing will remain the same for both models.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:21.130848+00:00",
+      "scraped_at": "2026-12-27T19:57:10.088344+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -433,7 +433,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:36.712771+00:00",
+      "scraped_at": "2026-12-27T19:57:25.213499+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -449,7 +449,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:36.772030+00:00",
+      "scraped_at": "2026-12-27T19:57:25.227332+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -465,7 +465,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:36.772099+00:00",
+      "scraped_at": "2026-12-27T19:57:25.227395+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -481,7 +481,7 @@
       "source_type": "media",
       "score": 0,
       "date": "2026-12-27",
-      "scraped_at": "2026-12-27T10:39:36.772134+00:00",
+      "scraped_at": "2026-12-27T19:57:25.227465+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
