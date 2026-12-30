@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T11:30:53.835767+00:00",
-    "article_count": 39,
-    "raw_count": 44,
+    "generated_at": "2026-12-30T11:09:54.363260+00:00",
+    "article_count": 40,
+    "raw_count": 43,
     "config_version": "4.0"
   },
   "articles": [
@@ -10,12 +10,12 @@
       "id": "fb5e9bc8b9a2",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "I've been working on this since earlier this year (2026) starting from the OpenClaw days when we weren't sure if Claude would continue allowing us to use our subscriptions. From then, I was already worried about centralized inference providers deciding whether you could buy...",
+      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze....",
       "source": "HackerNews",
       "source_type": "community",
       "score": 500,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:34.637151+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:36.998923+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -26,12 +26,12 @@
       "id": "e1e8b75c0476",
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
-      "summary": "Personally, I prefer LuaJIT’s FFI over Python’s C bindings. With LuaJIT, the code is closer to C. PyTorch is mature and has a large ecosystem, however Snowmoon keeps things scrappy and gives developers more control over the internals. Consider this an experimental toy.",
+      "summary": "",
       "source": "HackerNews",
       "source_type": "community",
       "score": 338,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:34.473842+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:36.855917+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -39,15 +39,15 @@
       ]
     },
     {
-      "id": "d4723bcf5fbc",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "summary": "",
+      "id": "a4f27ef69b37",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "summary": "leap is an experimental Lean 4 toolchain built with LLMs. Its kernel and soulgem are faster by wall time than Doppio; Doppio's assembly-level verification is stronger.",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 144,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:36.248018+00:00",
+      "score": 127,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:30.764561+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -61,26 +61,10 @@
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 100,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:33.979995+00:00",
+      "score": 101,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:36.290851+00:00",
       "authenticity_score": 0.6,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "19596c99a484",
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "url": "https://github.com/RavenscarAI/WholeChip",
-      "summary": "",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 23,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:35.526391+00:00",
-      "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
         "HackerNews"
@@ -93,9 +77,41 @@
       "summary": "Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they had different problems, so I decided to...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 20,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:32.446796+00:00",
+      "score": 22,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:34.841142+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "d4cbbf33c2aa",
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models,...",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 19,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:32.373926+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "963e99e931ed",
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "url": "https://foxmot.com/",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 17,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:32.010115+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -110,8 +126,8 @@
       "source": "HackerNews",
       "source_type": "community",
       "score": 17,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:33.042213+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:36.546318+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -119,83 +135,131 @@
       ]
     },
     {
-      "id": "054d4d12d8fd",
-      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models,...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 11,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:32.805231+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "178e5b6ed639",
-      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-      "summary": "TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search Works fully offline, no account creation, no tracking, no in-app purchases Hey everyone! A few days ago I wondered what the...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 11,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.247440+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "5998ff540513",
-      "title": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
-      "url": "https://icon.cooking/demo",
+      "id": "735551053089",
+      "title": "Show HN: Who said C# has to be heavy? 1,579 bytes of WASM",
+      "url": "https://onurgumus.github.io/zero-csharp/beacon/",
       "summary": "",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 6,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.497587+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "c04010fa1516",
-      "title": "Show HN: Callgeist – move your Artifacts out of Claude",
-      "url": "https://www.callgeist.com/",
-      "summary": "",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 5,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:33.140998+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "38e095967142",
-      "title": "Show HN: League of Legends (Patch 16.19) – Full 5v5 Games Trained Agent [video]",
-      "url": "https://www.youtube.com/watch?v=FRCkJYe_NcQ",
-      "summary": "Based on this custom method: https://miscellaneousstuff.github.io/2026/11/13/superhuman-l... . Project aims to achieve superhuman League of Legends AI (racing Elon and others :P), on modest compute.",
       "source": "HackerNews",
       "source_type": "community",
       "score": 3,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:36.627355+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:34.579433+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
         "HackerNews"
+      ]
+    },
+    {
+      "id": "c148bec9cd58",
+      "title": "Show HN: Godot 4.8 game template with Gemini (Planner) & Antigravity (Builder)",
+      "url": "https://github.com/sanjsanj/godot-gemini-antigravity",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 2,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:32.227829+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "6549b2bb24f3",
+      "title": "Show HN: Reference Checker – Parse citations locally, verify against databases",
+      "url": "https://referencechecker.app/",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 2,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:33.502392+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "0772cd29bab2",
+      "title": "Show HN: Kalamus – AI ePub translator that preserves original layout",
+      "url": "https://kalamus.app/en",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 2,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:34.437880+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "d8cba619dd82",
+      "title": "Show HN: Lemon-pi, the fastest inference plugin for pi agent to run local models",
+      "url": "https://github.com/noumena-labs/lemon-pi",
+      "summary": "We are excited to release lemon-pi, the fastest inference plugin for the pi agent to run local models. In the past few months, we have been researching and building new approaches for running large language models efficiently and quickly, and our idea is to treat the inference...",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 2,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:34.702516+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "e0db10cceace",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176401+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "TechCrunch AI"
+      ]
+    },
+    {
+      "id": "d91fdda496be",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176470+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "TechCrunch AI"
+      ]
+    },
+    {
+      "id": "27984ac4976f",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176496+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "TechCrunch AI"
       ]
     },
     {
@@ -206,8 +270,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859006+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176513+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -222,8 +286,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859086+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176528+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -238,8 +302,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859113+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176554+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -254,8 +318,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859135+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176569+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -270,8 +334,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859155+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176597+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -286,8 +350,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859184+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176617+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -302,8 +366,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859206+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176630+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -318,8 +382,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859229+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176648+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -334,8 +398,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859249+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176662+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -350,8 +414,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859272+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176680+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -366,8 +430,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859287+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176692+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -382,8 +446,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859307+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176708+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -398,8 +462,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859321+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:38.176722+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -407,67 +471,19 @@
       ]
     },
     {
-      "id": "1adc8db71ddc",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "source": "TechCrunch AI",
+      "id": "f9fb2257bc75",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in...",
+      "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859336+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.890847+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "7e1cf5522d78",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859354+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "e5f31667e477",
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859374+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "240dd9758225",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:37.859389+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
+        "MIT Tech Review"
       ]
     },
     {
@@ -478,8 +494,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.308868+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.890934+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -494,8 +510,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.308954+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.890975+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -503,19 +519,67 @@
       ]
     },
     {
-      "id": "f2e074f6b406",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some...",
-      "source": "MIT Tech Review",
+      "id": "581d0308fe55",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,...",
+      "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.309018+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979155+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
-        "MIT Tech Review"
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": "92385ab251b5",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979208+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": "e37f8b2b74a2",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979241+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": "936424ab2049",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979282+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "The Verge AI"
       ]
     },
     {
@@ -526,8 +590,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.385194+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979308+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -542,8 +606,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.385270+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979332+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -558,8 +622,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.385309+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979356+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -574,56 +638,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.385344+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "28d9b0938434",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.385400+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "d597810fd661",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.385443+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "3fba671181cd",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-29",
-      "scraped_at": "2026-12-29T11:30:53.385476+00:00",
+      "date": "2026-12-30",
+      "scraped_at": "2026-12-30T11:09:53.979379+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
