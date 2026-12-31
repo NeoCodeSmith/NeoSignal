@@ -1,37 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T11:09:54.363260+00:00",
-    "article_count": 40,
-    "raw_count": 43,
+    "generated_at": "2026-12-31T11:28:19.881514+00:00",
+    "article_count": 35,
+    "raw_count": 42,
     "config_version": "4.0"
   },
   "articles": [
     {
-      "id": "fb5e9bc8b9a2",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze....",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 500,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:36.998923+00:00",
-      "authenticity_score": 0.6,
-      "source_count": 1,
+      "id": "261f21da3587",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious,...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578256+00:00",
+      "authenticity_score": 0.8,
+      "source_count": 2,
       "all_sources": [
-        "HackerNews"
+        "The Verge AI",
+        "TechCrunch AI"
       ]
     },
     {
-      "id": "e1e8b75c0476",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "summary": "",
+      "id": "2f236ca4bc50",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze....",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 338,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:36.855917+00:00",
+      "score": 191,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:27:59.839897+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -42,28 +43,12 @@
       "id": "a4f27ef69b37",
       "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
       "url": "https://melb.now/",
-      "summary": "leap is an experimental Lean 4 toolchain built with LLMs. Its kernel and soulgem are faster by wall time than Doppio; Doppio's assembly-level verification is stronger.",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 127,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:30.764561+00:00",
-      "authenticity_score": 0.6,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "18d81efea9af",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 101,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:36.290851+00:00",
+      "score": 144,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:00.136470+00:00",
       "authenticity_score": 0.6,
       "source_count": 1,
       "all_sources": [
@@ -71,15 +56,31 @@
       ]
     },
     {
-      "id": "929bcf5bcc49",
-      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/anycua/kalino",
-      "summary": "Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they had different problems, so I decided to...",
+      "id": "7991079c1922",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "summary": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 22,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:34.841142+00:00",
+      "score": 67,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:27:59.702343+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "HackerNews"
+      ]
+    },
+    {
+      "id": "963e99e931ed",
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "url": "https://foxmot.com/",
+      "summary": "",
+      "source": "HackerNews",
+      "source_type": "community",
+      "score": 19,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:01.205809+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -94,8 +95,8 @@
       "source": "HackerNews",
       "source_type": "community",
       "score": 19,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:32.373926+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:01.642459+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -103,15 +104,15 @@
       ]
     },
     {
-      "id": "963e99e931ed",
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "url": "https://foxmot.com/",
+      "id": "5691a50e5c97",
+      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+      "url": "https://github.com/mishafyi/OpenDesign-MCP",
       "summary": "",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 17,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:32.010115+00:00",
+      "score": 18,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:00.337391+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -119,15 +120,15 @@
       ]
     },
     {
-      "id": "598c2ff32baf",
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "url": "https://chord.xerus.ai",
-      "summary": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start...",
+      "id": "9ba412db27f9",
+      "title": "Show HN: Interactive map of the global chip supply chain, 2005–2026",
+      "url": "https://chipsrc.com/",
+      "summary": "Wanted to see how chips actually move around the world, so I mapped 889 trade flows from 19,357 public documents. Click any arc or country, or scrub back to 2005. Built with Opus 5.6. All sources are here: [github.com/chip-supply-chain-sources](...",
       "source": "HackerNews",
       "source_type": "community",
-      "score": 17,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:36.546318+00:00",
+      "score": 5,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:02.044258+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -135,15 +136,15 @@
       ]
     },
     {
-      "id": "735551053089",
-      "title": "Show HN: Who said C# has to be heavy? 1,579 bytes of WASM",
-      "url": "https://onurgumus.github.io/zero-csharp/beacon/",
-      "summary": "",
+      "id": "e06b53f8558f",
+      "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+      "url": "https://openloss.com/",
+      "summary": "Hey HN! I scored various open-weight LLMs with perplexity-like scoring (bits per byte), similarly to the Anthropic and OpenAI posts Only base models are scored (non-instruct), ideally pure next-token predictors although recently even base models undergo some chat / instruction...",
       "source": "HackerNews",
       "source_type": "community",
       "score": 3,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:34.579433+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:02.754101+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -151,15 +152,15 @@
       ]
     },
     {
-      "id": "c148bec9cd58",
-      "title": "Show HN: Godot 4.8 game template with Gemini (Planner) & Antigravity (Builder)",
-      "url": "https://github.com/sanjsanj/godot-gemini-antigravity",
-      "summary": "",
+      "id": "a5c802dc6530",
+      "title": "Show HN: LLM Inference on a VAX",
+      "url": "https://github.com/dboreham/vaxllm",
+      "summary": "I'd been wondering how far back in computer history it would have been plausible for someone to invent the LLM concept, given available hardware. Over the Thanksgiving holiday I resurrected my VAX (a little one: Vaxstation 4000) and gave Claude a VMS login. It was able to port...",
       "source": "HackerNews",
       "source_type": "community",
       "score": 2,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:32.227829+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:01.088274+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -167,51 +168,19 @@
       ]
     },
     {
-      "id": "6549b2bb24f3",
-      "title": "Show HN: Reference Checker – Parse citations locally, verify against databases",
-      "url": "https://referencechecker.app/",
-      "summary": "",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 2,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:33.502392+00:00",
+      "id": "823fa159289d",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.288797+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "0772cd29bab2",
-      "title": "Show HN: Kalamus – AI ePub translator that preserves original layout",
-      "url": "https://kalamus.app/en",
-      "summary": "",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 2,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:34.437880+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "d8cba619dd82",
-      "title": "Show HN: Lemon-pi, the fastest inference plugin for pi agent to run local models",
-      "url": "https://github.com/noumena-labs/lemon-pi",
-      "summary": "We are excited to release lemon-pi, the fastest inference plugin for the pi agent to run local models. In the past few months, we have been researching and building new approaches for running large language models efficiently and quickly, and our idea is to treat the inference...",
-      "source": "HackerNews",
-      "source_type": "community",
-      "score": 2,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:34.702516+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "HackerNews"
+        "TechCrunch AI"
       ]
     },
     {
@@ -222,8 +191,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176401+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.288862+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -238,8 +207,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176470+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.288909+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -254,8 +223,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176496+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.288939+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -270,8 +239,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176513+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.288964+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -286,8 +255,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176528+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.288996+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -302,8 +271,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176554+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289021+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -318,8 +287,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176569+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289049+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -334,8 +303,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176597+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289071+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -350,8 +319,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176617+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289101+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -366,24 +335,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176630+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "7156e7305aa8",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176648+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289122+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -398,8 +351,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176662+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289172+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -414,8 +367,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176680+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289200+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -430,8 +383,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176692+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289237+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -446,24 +399,8 @@
       "source": "TechCrunch AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176708+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "TechCrunch AI"
-      ]
-    },
-    {
-      "id": "8168b3ba546c",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:38.176722+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:04.289270+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -478,8 +415,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.890847+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.548755+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -494,8 +431,8 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.890934+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.548884+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -510,12 +447,60 @@
       "source": "MIT Tech Review",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.890975+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.548967+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
         "MIT Tech Review"
+      ]
+    },
+    {
+      "id": "fb8b3e3bac30",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578073+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": "0ef4c56023fb",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave,...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578172+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "The Verge AI"
+      ]
+    },
+    {
+      "id": "d9bfa733b424",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11...",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "score": 0,
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578306+00:00",
+      "authenticity_score": 0.5,
+      "source_count": 1,
+      "all_sources": [
+        "The Verge AI"
       ]
     },
     {
@@ -526,8 +511,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979155+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578352+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -542,8 +527,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979208+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578398+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -558,24 +543,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979241+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "936424ab2049",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979282+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578443+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
@@ -590,56 +559,8 @@
       "source": "The Verge AI",
       "source_type": "media",
       "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979308+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "f83a1f333045",
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979332+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "359620d55f3f",
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979356+00:00",
-      "authenticity_score": 0.5,
-      "source_count": 1,
-      "all_sources": [
-        "The Verge AI"
-      ]
-    },
-    {
-      "id": "fa6dad5c3113",
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to...",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "score": 0,
-      "date": "2026-12-30",
-      "scraped_at": "2026-12-30T11:09:53.979379+00:00",
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31T11:28:19.578554+00:00",
       "authenticity_score": 0.5,
       "source_count": 1,
       "all_sources": [
